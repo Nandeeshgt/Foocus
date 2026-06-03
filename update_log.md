@@ -89,7 +89,6 @@ This version includes various package updates. If the auto-update doesn't work y
 * Add performance "hyper-sd" (based on [Hyper-SDXL 4 step LoRA](https://huggingface.co/ByteDance/Hyper-SD/blob/main/Hyper-SDXL-4steps-lora.safetensors))
 * Add [AlignYourSteps](https://research.nvidia.com/labs/toronto-ai/AlignYourSteps/) scheduler by Nvidia, see 
 * Add [TCD](https://github.com/jabir-zheng/TCD) sampler and scheduler (based on sgm_uniform)
-* Add NSFW image censoring (disables intermediate image preview while generating). Set config value `default_black_out_nsfw` to True to always enable.
 * Add argument `--enable-describe-uov-image` to automatically describe uploaded images for upscaling
 * Add inline lora prompt references with subfolder support, example prompt: `colorful bird <lora:toucan:1.2>`
 * Add size and aspect ratio recommendation on image describe

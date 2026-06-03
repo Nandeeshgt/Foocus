@@ -64,6 +64,9 @@ if args.always_cpu:
         torch.set_num_threads(args.always_cpu)
     print(f"Running on {torch.get_num_threads()} CPU threads")
     cpu_state = CPUState.CPU
+elif cpu_state == CPUState.GPU and not xpu_available and not torch.cuda.is_available():
+    print("CUDA is not available; falling back to CPU mode.")
+    cpu_state = CPUState.CPU
 
 def is_intel_xpu():
     global cpu_state
